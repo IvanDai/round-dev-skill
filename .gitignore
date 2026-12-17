@@ -1,0 +1,12 @@
+# macOS / OS metadata
+.DS_Store
+Thumbs.db
+
+# Local Ratchet workflow state
+.ratchet/
+
+# Editor / IDE configs
+.vscode/
+.idea/
+*.swp
+*.swo
